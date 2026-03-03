@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- tailwind and daisy ui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- fontawsome -->
+    <script src="https://kit.fontawesome.com/51720fd0e9.js" crossorigin="anonymous"></script>
+    <!-- css file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                    tabindex="-1"
+                    class="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2">
+                    <li><a>Home</a></li>
+                    <li onclick="loadAllProducts()"><a>Products</a></li>
+                    <li><a>About</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+                </div>
+                <a class="btn btn-ghost text-3xl font-bold text-blue-600">SwiftCraft</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 text-gray-500 font-semibold text-xl">
+                    <li><a>Home</a></li>
+                    <li id="products-btn"><a>Products</a></li>
+                    <li><a>About</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a class=""><img src="Assets/shopping-cart (1).png" alt=""></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- banner -->
+    <section id="banner" class=" mb-10">
+        <div class="bg-hero">
+            <div class="hero-content">
+                <div class=" ">
+                    <h1 class="mb-5 text-5xl text-gray-200 font-bold">Best Collection For You</h1>
+                    <p class="max-w-md mb-5 text-xl text-gray-200 font-semibold">
+                        Discover the latest trends in fashion, electronics and more, shop with confidence and style at SwiftCraft.
+                    </p>
+                    <button class="btn btn-primary font-semibold px-10 py-5">Shop Now</button>
+                </div>
+            </div>
+                           
+        </div>
+    </section>
+    <!-- banner end -->
+
+
+    <!-- info section start -->
+    <section id="info" class="bg-gray-200 p-10 ">
+        <div class="sm:flex-row sm:space-y-10 lg:space-y-0 lg:flex gap-5 mx-auto"> 
+            <div class=" shadow-md bg-white rounded-lg space-y-8 p-5">
+                <div>
+                    <img  class="bg-blue-200 px-3 py-2 rounded-md border-5 border-white shadow-md -mt-10"  src="Assets/delivery-car.png" alt="">
+                </div>    
+                <h3 class="text-2xl font-bold">Fast Delivery</h3>
+                <p class="text-xl font-semibold">Get your orders delivered to your doorstep quickly and efficiently.</p>
+            </div>
+            <div class="shadow-md bg-white rounded-lg space-y-8 p-5" >
+                <div>
+                    <img  class="bg-blue-200 px-3 py-2 rounded-md border-5 border-white shadow-md -mt-10"  src="Assets/delivery-car.png" alt="">
+                </div>    
+                <h3 class="text-2xl font-bold">Fast Delivery</h3>
+                <p class="text-xl font-semibold">Get your orders delivered to your doorstep quickly and efficiently.</p>
+            </div>
+            <div class="shadow-md bg-white rounded-lg space-y-8 p-5">
+                <div>
+                    <img  class="bg-blue-200 px-3 py-2 rounded-md border-5 border-white shadow-md -mt-10"  src="Assets/delivery-car.png" alt="">
+                </div>    
+                <h3 class="text-2xl font-bold">Fast Delivery</h3>
+                <p class="text-xl font-semibold">Get your orders delivered to your doorstep quickly and efficiently.</p>
+            </div>
+            <div class="shadow-md bg-white rounded-lg space-y-8 p-5">
+                <div>
+                    <img  class="bg-blue-200 px-3 py-2 rounded-md border-5 border-white shadow-md -mt-10"  src="Assets/delivery-car.png" alt="">
+                </div>    
+                <h3 class="text-2xl font-bold">Fast Delivery</h3>
+                <p class="text-xl font-semibold">
+                    Get your orders delivered to your doorstep quickly and efficiently.
+                </p>
+            </div>    
+        </div>
+    </section>
+    <!-- info section end -->
+
+    <!-- trending section start -->
+    <section id="trending" class=""> 
+        <h1 class="text-3xl font-bold mt-10">Trending Now</h1>
+        <div  id="photoCard">
+        </div> 
+    </section>
+    <!-- trending section end -->
+
+    <!-- all products section -->
+    <section id="product-section">
+        <div id="products" class="hidden">        
+        </div>
+    </section>
+
+    <script src="JS/script.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>
